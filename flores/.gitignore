@@ -1,0 +1,4 @@
+# intermedios (capturas 3x, cuadros de prueba, masters ProRes)
+build/
+video/audio/stems/
+video/audio/master.wav

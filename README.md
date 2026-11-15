@@ -1,5 +1,7 @@
 # Siniestro Tattoo Studio · demo de Elevate Negocios
 
+> Otro proyecto en este repo: [`flores/`](flores/README.md) (Las Flores de Francisca).
+
 Pieza spec: la página que se le propone al dueño y el video vertical de 27 s que la presenta.
 La interfaz del video **es** la página real, capturada cuadro por cuadro.
 

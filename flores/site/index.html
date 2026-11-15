@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Las Flores de Francisca · Ramos y arreglos en la Narvarte</title>
+<meta name="description" content="Ramos y arreglos personalizados con flores de temporada. Cumbres de Maltrata 155, col. Narvarte, CDMX.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E1A12">
+<style>
+@font-face{font-family:Outfit;src:url(fonts/outfit-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Outfit;src:url(fonts/outfit-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Outfit;src:url(fonts/outfit-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Outfit;src:url(fonts/outfit-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Outfit;src:url(fonts/outfit-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Dancing Script";src:url(fonts/dancing-script-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bosque:#0E1A12;--bosque2:#15261B;--bosque3:#1D3325;--hoja:#5E8C61;--crema:#F6EFE6;--crema2:#CFC8BC;--rosa:#E58FA8;--girasol:#F2B705;--liston:#C9A227;--wa:#25D366;
+  --linea:rgba(246,239,230,.14);--vidrio:rgba(246,239,230,.07);--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--bosque);color:var(--crema);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(620px 460px at 12% -4%,rgba(242,183,5,.13),transparent 70%),radial-gradient(560px 520px at 104% 30%,rgba(94,140,97,.22),transparent 70%),radial-gradient(520px 480px at -6% 78%,rgba(229,143,168,.10),transparent 70%)}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+.script{font-family:"Dancing Script",cursive;font-weight:700}
+
+/* barra */
+.bar{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);background:rgba(14,26,18,.72);border-bottom:1px solid var(--linea)}
+.bar .wrap{display:flex;align-items:center;gap:10px;height:60px}
+.bar img{width:38px;height:38px;border-radius:50%}
+.bar b{font-weight:600;font-size:15.5px;letter-spacing:.01em;flex:1;white-space:nowrap}
+.bar a{font-weight:600;font-size:14px;padding:9px 15px;border-radius:999px;background:var(--crema);color:var(--bosque)}
+
+/* portada */
+.hero{padding-top:30px;padding-bottom:26px;text-align:center}
+.hero .logo{width:196px;height:196px;border-radius:50%;margin:0 auto;box-shadow:0 0 0 1px rgba(201,162,39,.9),0 0 0 9px rgba(201,162,39,.10),0 26px 60px rgba(0,0,0,.5)}
+.over{margin-top:26px;font-size:12.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--liston)}
+h1{margin-top:10px;font-weight:800;font-size:46px;line-height:1.0;letter-spacing:-.015em;text-transform:uppercase}
+h1 .script{display:block;margin-top:6px;font-size:45px;line-height:1.05;text-transform:none;letter-spacing:0;color:var(--rosa)}
+.lead{margin:16px auto 0;max-width:330px;font-size:17px;color:var(--crema2)}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;border-radius:999px;font-weight:700;font-size:17px;letter-spacing:.02em;
+  background:var(--wa);color:#06250F;box-shadow:0 14px 34px rgba(37,211,102,.24)}
+.cta svg{width:25px;height:25px;flex:none}
+.hero .cta{margin-top:24px}
+.ghost{display:block;margin-top:12px;font-weight:600;font-size:15px;color:var(--crema);padding:12px}
+.ghost::after{content:" ↓";color:var(--liston)}
+
+/* chips de seccion */
+.chips{display:flex;gap:8px;justify-content:center;padding:8px 0 4px}
+.chip{padding:10px 14px;border-radius:999px;border:1px solid var(--linea);background:var(--vidrio);font-weight:600;font-size:13px;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--crema);color:var(--bosque);border-color:var(--crema)}
+
+section{padding:40px 0 8px;scroll-margin-top:64px}
+h2{font-weight:800;font-size:31px;line-height:1.05;letter-spacing:-.01em;text-transform:uppercase}
+h2 .script{text-transform:none;font-size:34px;color:var(--rosa);letter-spacing:0}
+.sub{margin-top:8px;color:var(--crema2);font-size:16px}
+
+/* catalogo */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.card{position:relative;border-radius:var(--r);overflow:hidden;background:var(--bosque2);border:1px solid var(--linea)}
+.card.wide{grid-column:1/-1}
+.card img{width:100%;aspect-ratio:1/1.08;object-fit:cover}
+.card.wide img{aspect-ratio:1.5/1}
+.card .meta{display:flex;align-items:center;gap:8px;padding:11px 12px 12px}
+.card .name{flex:1;font-weight:600;font-size:14.5px;line-height:1.2}
+.card .add{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--linea);background:var(--vidrio);font-size:22px;line-height:1;font-weight:500;display:grid;place-items:center}
+.card.on{border-color:var(--liston);box-shadow:0 0 0 1px var(--liston)}
+.card.on .add{background:var(--liston);border-color:var(--liston);color:var(--bosque)}
+.card[hidden]{display:none}
+
+/* pedido */
+.order{margin-top:20px;border-radius:26px;padding:22px 18px 20px;background:linear-gradient(160deg,rgba(246,239,230,.10),rgba(246,239,230,.04));border:1px solid var(--linea)}
+.field+.field{margin-top:20px}
+.field>span{display:block;font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--liston);margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt i{display:block;font-style:normal;padding:10px 15px;border-radius:999px;border:1px solid var(--linea);background:var(--vidrio);font-weight:500;font-size:15px}
+.opt input:checked+i{background:var(--crema);border-color:var(--crema);color:var(--bosque);font-weight:600}
+.opt input:focus-visible+i{outline:2px solid var(--girasol);outline-offset:2px}
+textarea{display:block;width:100%;min-height:84px;resize:vertical;border-radius:16px;border:1px solid var(--linea);background:rgba(14,26,18,.55);color:var(--crema);font:400 16px/1.4 Outfit,system-ui,sans-serif;padding:13px 14px}
+textarea::placeholder{color:rgba(207,200,188,.6)}
+.resumen{margin:20px 0 16px;padding:14px 15px;border-radius:16px;background:rgba(14,26,18,.6);border:1px dashed rgba(201,162,39,.5);font-size:15px;color:var(--crema2);white-space:pre-line}
+.resumen b{color:var(--crema);font-weight:600}
+.nota{margin-top:12px;text-align:center;font-size:13.5px;color:var(--crema2)}
+
+/* visitanos */
+.place{margin-top:20px;border-radius:26px;overflow:hidden;border:1px solid var(--linea);background:var(--bosque2)}
+.place .map{position:relative;height:170px;background:
+  linear-gradient(90deg,transparent 49.2%,rgba(246,239,230,.10) 49.2% 50.8%,transparent 50.8%) 0 0/88px 100%,
+  linear-gradient(0deg,transparent 48.5%,rgba(246,239,230,.10) 48.5% 51.5%,transparent 51.5%) 0 0/100% 68px,
+  radial-gradient(300px 200px at 50% 50%,#24402E,#15261B)}
+.place .pin{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-40px 0 0 -23px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--rosa);box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.place .pin::after{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--bosque)}
+.place .txt{padding:18px 18px 20px}
+.place .txt b{display:block;font-weight:700;font-size:20px}
+.place .txt p{color:var(--crema2);font-size:16px;margin-top:2px}
+.place .go{display:flex;align-items:center;justify-content:center;margin-top:16px;min-height:52px;border-radius:999px;border:1px solid var(--crema);font-weight:600;font-size:16px}
+
+footer{padding:44px 0 46px;text-align:center;color:var(--crema2);font-size:13.5px}
+footer img{width:64px;height:64px;border-radius:50%;margin:0 auto 14px}
+footer .script{font-size:26px;color:var(--crema)}
+footer small{display:block;margin-top:14px;font-size:12.5px;opacity:.8}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);z-index:30;
+  padding:12px 18px;border-radius:999px;background:var(--crema);color:var(--bosque);font-weight:600;font-size:14.5px;white-space:nowrap;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.toast.show{transform:translate(-50%,0)}
+
+/* modo captura (video e imagen para el cliente): sin barra fija ni transiciones, con margen para la isla del celular */
+html.capture{scroll-behavior:auto}
+html.capture *{transition:none!important;animation:none!important}
+html.capture .bar{position:static;padding-top:50px;backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(14,26,18,.9)}
+html.capture.sticky .bar{position:sticky;background:#0E1A12}
+html.capture .toast:not(.show){display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <img src="img/logo.png" alt="" width="38" height="38">
+  <b>Las Flores de Francisca</b>
+  <a href="#pedido">Pedir</a>
+</div></div>
+
+<main>
+<div class="wrap hero" id="inicio">
+  <img class="logo" id="hero-logo" src="img/logo.png" alt="Las Flores de Francisca" width="196" height="196">
+  <p class="over">Narvarte · CDMX</p>
+  <h1>Tu ramo, <span class="script">como tú lo quieres</span></h1>
+  <p class="lead">Ramos y arreglos personalizados con flores de temporada.</p>
+  <a class="cta" href="#pedido" id="hero-cta">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.800L3 29l6.700-1.900c1.900 1 4 1.600 6.300 1.600 7.200 0 13-5.700 13-12.800S23.200 3 16 3zm0 23.300c-2 0-3.900-.6-5.500-1.600l-.4-.2-4 1.100 1.100-3.800-.3-.4c-1.100-1.700-1.700-3.600-1.700-5.600C5.200 10 10 5.300 16 5.300S26.800 10 26.800 15.800 22 26.300 16 26.300zm5.900-7.800c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.200-.2.2-.4.2-.7.1-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.4-.3.3-1.200 1.100-1.200 2.800s1.200 3.200 1.400 3.500c.2.2 2.400 3.700 5.900 5.100 2.900 1.200 3.500.9 4.100.9.600-.1 1.900-.8 2.200-1.500.3-.8.3-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg>
+    Pide por WhatsApp</a>
+  <a class="ghost" href="#catalogo">Ver el catálogo</a>
+</div>
+
+<section id="catalogo"><div class="wrap">
+  <h2>Catálogo <span class="script">de flores</span></h2>
+  <p class="sub">Toca el <b>+</b> en lo que te guste y lo agregamos a tu pedido.</p>
+  <div class="chips" role="group" aria-label="Secciones" style="margin-top:16px;justify-content:flex-start">
+    <button class="chip" data-tab="ramos" aria-pressed="true">Ramos</button>
+    <button class="chip" data-go="#pedido" aria-pressed="false">Arreglos</button>
+    <button class="chip" data-tab="temporada" aria-pressed="false">Temporada</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="pedido"><div class="wrap">
+  <h2>Arreglos <span class="script">a tu gusto</span></h2>
+  <p class="sub">Cuéntanos qué quieres y te llega listo para enviarlo por WhatsApp.</p>
+  <form class="order" id="order" autocomplete="off">
+    <label class="field" style="display:block"><span>¿Qué necesitas?</span>
+      <div class="opts" id="o-tipo"></div></label>
+    <div class="field"><span>Flores que te gustan</span>
+      <div class="opts" id="o-flores"></div></div>
+    <label class="field" style="display:block"><span>Algún detalle</span>
+      <textarea id="o-nota" maxlength="240" placeholder="Colores, para quién es, para cuándo…"></textarea></label>
+    <div class="resumen" id="resumen" aria-live="polite"></div>
+    <button class="cta" type="submit" id="o-enviar">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.800L3 29l6.700-1.900c1.900 1 4 1.600 6.300 1.600 7.200 0 13-5.700 13-12.800S23.200 3 16 3zm0 23.300c-2 0-3.900-.6-5.500-1.600l-.4-.2-4 1.100 1.100-3.800-.3-.4c-1.100-1.700-1.700-3.600-1.700-5.600C5.200 10 10 5.300 16 5.300S26.800 10 26.800 15.800 22 26.300 16 26.300zm5.900-7.800c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.200-.2.2-.4.2-.7.1-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.3-.5.100-.2.100-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.4-.3.3-1.200 1.100-1.200 2.800s1.200 3.200 1.400 3.500c.2.2 2.400 3.700 5.900 5.100 2.900 1.200 3.500.9 4.100.9.600-.1 1.900-.8 2.200-1.500.3-.8.3-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg>
+      Pide por WhatsApp</button>
+    <p class="nota">Se abre WhatsApp con tu pedido ya escrito.</p>
+  </form>
+</div></section>
+
+<section id="visitanos"><div class="wrap">
+  <h2>Visítanos <span class="script">en la Narvarte</span></h2>
+  <div class="place">
+    <div class="map" aria-hidden="true"><i class="pin"></i></div>
+    <div class="txt">
+      <b>Cumbres de Maltrata 155</b>
+      <p>Col. Narvarte, Ciudad de México</p>
+      <a class="go" id="maps" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Las+Flores+de+Francisca+Cumbres+de+Maltrata+155+Narvarte+CDMX">Cómo llegar</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <img src="img/logo.png" alt="" width="64" height="64">
+  <p class="script">Las Flores de Francisca</p>
+  <p>Cumbres de Maltrata 155, Narvarte, CDMX</p>
+  <small>Demo de cortesía de Elevate Negocios · pieza no oficial</small>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function () {
+  var Q = new URLSearchParams(location.search);
+  var CAPTURE = Q.get('capture') === '1';
+  if (CAPTURE) document.documentElement.classList.add('capture');
+  if (Q.get('sticky') === '1') document.documentElement.classList.add('sticky');
+  var WA = (Q.get('wa') || '').replace(/\D/g, '');   // sin numero confirmado: WhatsApp deja elegir el contacto
+
+  var ITEMS = [
+    { id: 'ramo_pastel', name: 'Ramo pastel con eucalipto', g: 'ramos', wide: true },
+    { id: 'ramo_hortensia', name: 'Ramo con hortensia', g: 'ramos' },
+    { id: 'ramo_lila', name: 'Ramo en papel lila', g: 'ramos' },
+    { id: 'ramo_colorido', name: 'Ramo colorido', g: 'ramos', wide: true },
+    { id: 'girasoles', name: 'Girasoles', g: 'temporada', wide: true },
+    { id: 'tulipanes', name: 'Tulipanes', g: 'temporada' },
+    { id: 'lilis', name: 'Lilis', g: 'temporada' },
+    { id: 'rosas', name: 'Rosas de jardín', g: 'temporada' },
+    { id: 'dalias', name: 'Dalias', g: 'temporada' },
+    { id: 'crisantemos', name: 'Crisantemos', g: 'temporada' },
+    { id: 'statice', name: 'Flor de temporada', g: 'temporada' }
+  ];
+  var TIPOS = ['Un ramo', 'Un arreglo', 'Flores sueltas'];
+  var FLORES = ['Girasoles', 'Tulipanes', 'Lilis', 'Rosas', 'Dalias', 'Hortensia', 'Crisantemos', 'Alstroemerias'];
+  var picked = {};
+  var $ = function (s) { return document.querySelector(s); };
+
+  var grid = $('#grid');
+  ITEMS.forEach(function (it) {
+    var c = document.createElement('article');
+    c.className = 'card' + (it.wide ? ' wide' : ''); c.dataset.id = it.id; c.dataset.g = it.g;
+    c.innerHTML = '<img src="' + (window.__IMG ? window.__IMG[it.id] : 'img/' + it.id + '.jpg') + '" alt="' + it.name + '" loading="' + (CAPTURE ? 'eager' : 'lazy') + '">' +
+      '<div class="meta"><span class="name">' + it.name + '</span>' +
+      '<button class="add" type="button" aria-pressed="false" aria-label="Agregar ' + it.name + ' a mi pedido">+</button></div>';
+    grid.appendChild(c);
+  });
+  function showTab(g) {
+    grid.querySelectorAll('.card').forEach(function (c) { c.hidden = c.dataset.g !== g; });
+    document.querySelectorAll('.chip[data-tab]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tab === g ? 'true' : 'false'); });
+  }
+  showTab(Q.get('tab') === 'temporada' ? 'temporada' : 'ramos');
+  document.querySelectorAll('.chip').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.dataset.tab) showTab(b.dataset.tab);
+      else document.querySelector(b.dataset.go).scrollIntoView();
+    });
+  });
+  var toastT;
+  function toast(msg) {
+    var t = $('#toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('show'); }, 1800);
+  }
+  grid.addEventListener('click', function (e) {
+    var b = e.target.closest('.add'); if (!b) return;
+    var c = b.closest('.card'), it = ITEMS.filter(function (x) { return x.id === c.dataset.id; })[0];
+    var on = !picked[it.id];
+    if (on) picked[it.id] = it.name; else delete picked[it.id];
+    c.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.textContent = on ? '✓' : '+';
+    toast(on ? 'Agregado a tu pedido' : 'Lo quitamos de tu pedido');
+    summary();
+  });
+
+  function opts(el, name, type, list) {
+    el.innerHTML = list.map(function (v, i) {
+      return '<label class="opt"><input type="' + type + '" name="' + name + '" value="' + v + '"' + (type === 'radio' && i === 0 ? ' checked' : '') + '><i>' + v + '</i></label>';
+    }).join('');
+  }
+  opts($('#o-tipo'), 'tipo', 'radio', TIPOS);
+  opts($('#o-flores'), 'flores', 'checkbox', FLORES);
+
+  function message() {
+    var f = $('#order');
+    var tipo = f.querySelector('input[name="tipo"]:checked').value.toLowerCase();
+    var flores = [].map.call(f.querySelectorAll('input[name="flores"]:checked'), function (i) { return i.value.toLowerCase(); });
+    var vistos = Object.keys(picked).map(function (k) { return picked[k]; });
+    var nota = $('#o-nota').value.trim();
+    var lines = ['Hola, quiero pedir ' + tipo + '.'];
+    if (vistos.length) lines.push('Me gustó del catálogo: ' + vistos.join(', ') + '.');
+    if (flores.length) lines.push('Flores: ' + flores.join(', ') + '.');
+    if (nota) lines.push('Detalle: ' + nota);
+    return lines;
+  }
+  function summary() {
+    var l = message();
+    $('#resumen').innerHTML = '<b>Tu mensaje:</b>\n' + l.map(function (s) { return s.replace(/</g, '&lt;'); }).join('\n');
+  }
+  $('#order').addEventListener('input', summary);
+  $('#order').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(message().join('\n'));
+    if (CAPTURE) { toast('Se abriría WhatsApp con tu pedido'); return; }
+    window.open(url, '_blank', 'noopener');
+  });
+  summary();
+  window.__flores = { showTab: showTab };
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { document.documentElement.dataset.ready = '1'; });
+})();
+</script>
+</body>
+</html>

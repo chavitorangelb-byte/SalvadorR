@@ -1,0 +1,1101 @@
+{
+ "FPS": 60,
+ "DUR": 18.5,
+ "BPM": 120,
+ "SCENES": [
+  {
+   "id": "golpe",
+   "t0": 0,
+   "t1": 0.5,
+   "name": "Golpe: el listón cruza y se corta"
+  },
+  {
+   "id": "ramo",
+   "t0": 0.5,
+   "t1": 2,
+   "name": "El listón ata el ramo (girasoles y lilis)"
+  },
+  {
+   "id": "logo",
+   "t0": 2,
+   "t1": 3,
+   "name": "El nudo se vuelve el círculo del logo"
+  },
+  {
+   "id": "telefono",
+   "t0": 3,
+   "t1": 6,
+   "name": "El círculo se vuelve teléfono; tres tarjetas"
+  },
+  {
+   "id": "temporada",
+   "t0": 6,
+   "t1": 8,
+   "name": "Paneles en profundidad: flores de temporada"
+  },
+  {
+   "id": "color",
+   "t0": 8,
+   "t1": 10,
+   "name": "Muro de color en isométrico"
+  },
+  {
+   "id": "catalogo",
+   "t0": 10,
+   "t1": 12,
+   "name": "Catálogo en su página"
+  },
+  {
+   "id": "whatsapp",
+   "t0": 12,
+   "t1": 13.75,
+   "name": "Botón: pide por WhatsApp"
+  },
+  {
+   "id": "cierre",
+   "t0": 13.75,
+   "t1": 16,
+   "name": "El teléfono se cierra al logo"
+  },
+  {
+   "id": "endcard",
+   "t0": 16,
+   "t1": 18.5,
+   "name": "End card"
+  }
+ ],
+ "T": {
+  "cross": [
+   0,
+   0.34
+  ],
+  "cut": 0.5,
+  "panelA": [
+   0.56,
+   1.06
+  ],
+  "panelB": [
+   0.8,
+   1.3
+  ],
+  "wrap": [
+   0.56,
+   1.5
+  ],
+  "cinch": [
+   1.5,
+   1.9
+  ],
+  "collapse": [
+   2,
+   2.42
+  ],
+  "ring": [
+   2,
+   2.5
+  ],
+  "iris": [
+   2.2,
+   2.78
+  ],
+  "k1out": [
+   2.52,
+   2.8
+  ],
+  "toPhone": [
+   3,
+   3.6
+  ],
+  "stamps": [
+   3.25,
+   4,
+   4.75
+  ],
+  "scrollCat": [
+   4.9,
+   5.6
+  ],
+  "ribbonLeave": [
+   5.3,
+   5.95
+  ],
+  "whip1": [
+   5.5,
+   6.08
+  ],
+  "galleryIn": [
+   5.92,
+   6.2,
+   6.48
+  ],
+  "k3out": [
+   7.72,
+   7.98
+  ],
+  "whip2": [
+   7.84,
+   8.36
+  ],
+  "wallIn": [
+   8.18,
+   8.3,
+   8.42,
+   8.54
+  ],
+  "k4out": [
+   9.74,
+   9.98
+  ],
+  "whip3": [
+   9.84,
+   10.32
+  ],
+  "chipsIn": [
+   10.36,
+   10.56,
+   10.76
+  ],
+  "tapTab": 10.95,
+  "scrollTemp": [
+   11.05,
+   11.95
+  ],
+  "k5out": [
+   12,
+   12.24
+  ],
+  "chipsOut": [
+   12,
+   12.1,
+   12.2
+  ],
+  "scrollBtn": [
+   12,
+   12.48
+  ],
+  "tapBtn": 12.48,
+  "btnUp": [
+   12.5,
+   12.92
+  ],
+  "underline": [
+   12.56,
+   12.96
+  ],
+  "pulses": [
+   13,
+   13.5
+  ],
+  "btnDown": [
+   13.72,
+   14.02
+  ],
+  "scrollTop": [
+   13.8,
+   14.42
+  ],
+  "close": [
+   14.5,
+   15.12
+  ],
+  "k7out": [
+   15.94,
+   16.18
+  ],
+  "whip4": [
+   15.98,
+   16.36
+  ],
+  "hit16": 16,
+  "end": {
+   "over": 16.28,
+   "script": 16.3,
+   "legal": 16.4,
+   "divider": [
+    16.36,
+    16.9
+   ],
+   "pill": 16.62,
+   "elevate": 16.86,
+   "desde": 17.05,
+   "precio": 17.45
+  }
+ },
+ "KINETIC": [
+  {
+   "id": "k1",
+   "out": [
+    2.52,
+    2.8
+   ],
+   "lines": [
+    {
+     "font": "sans",
+     "color": "crema",
+     "parts": [
+      [
+       "TU",
+       [
+        "L1",
+        0
+       ],
+       "drop"
+      ],
+      [
+       "RAMO",
+       [
+        "L1",
+        1
+       ],
+       "pop"
+      ]
+     ]
+    },
+    {
+     "font": "script",
+     "color": "rosa",
+     "parts": [
+      [
+       "como",
+       [
+        "L1",
+        2
+       ],
+       "rise"
+      ],
+      [
+       "tú",
+       [
+        "L1",
+        3
+       ],
+       "rise"
+      ],
+      [
+       "lo",
+       [
+        "L1",
+        4
+       ],
+       "rise"
+      ],
+      [
+       "quieres",
+       [
+        "L1",
+        5
+       ],
+       "rise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "out": [
+    7.72,
+    7.98
+   ],
+   "lines": [
+    {
+     "font": "sans",
+     "color": "crema",
+     "parts": [
+      [
+       "FLORES",
+       [
+        "L3",
+        0
+       ],
+       "track"
+      ]
+     ]
+    },
+    {
+     "font": "script",
+     "color": "girasol",
+     "parts": [
+      [
+       "de",
+       [
+        "L3",
+        1
+       ],
+       "rise"
+      ],
+      [
+       "temporada",
+       [
+        "L3",
+        2
+       ],
+       "rise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "out": [
+    9.74,
+    9.98
+   ],
+   "lines": [
+    {
+     "font": "sans",
+     "color": "crema",
+     "parts": [
+      [
+       "TODO",
+       [
+        "L4",
+        1
+       ],
+       "slide"
+      ],
+      [
+       "EL",
+       [
+        "L4",
+        2
+       ],
+       "drop"
+      ],
+      [
+       "COLOR",
+       [
+        "L4",
+        3
+       ],
+       "pop"
+      ]
+     ]
+    },
+    {
+     "font": "script",
+     "color": "rosa",
+     "parts": [
+      [
+       "de",
+       [
+        "L4",
+        4
+       ],
+       "rise"
+      ],
+      [
+       "tu",
+       [
+        "L4",
+        5
+       ],
+       "rise"
+      ],
+      [
+       "puesto",
+       [
+        "L4",
+        6
+       ],
+       "rise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "out": [
+    12,
+    12.24
+   ],
+   "lines": [
+    {
+     "font": "sans",
+     "color": "crema",
+     "parts": [
+      [
+       "EN",
+       [
+        "L5",
+        3
+       ],
+       "rise"
+      ],
+      [
+       "TU",
+       [
+        "L5",
+        4
+       ],
+       "drop"
+      ],
+      [
+       "PROPIA",
+       [
+        "L5",
+        5
+       ],
+       "slide"
+      ]
+     ]
+    },
+    {
+     "font": "script",
+     "color": "girasol",
+     "parts": [
+      [
+       "página",
+       [
+        "L5",
+        6
+       ],
+       "pop"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "out": [
+    15.94,
+    16.18
+   ],
+   "small": true,
+   "lines": [
+    {
+     "font": "script",
+     "color": "crema",
+     "parts": [
+      [
+       "Las",
+       [
+        "L7",
+        0
+       ],
+       "rise"
+      ],
+      [
+       "Flores",
+       [
+        "L7",
+        1
+       ],
+       "rise"
+      ],
+      [
+       "de",
+       [
+        "L7",
+        2
+       ],
+       "rise"
+      ],
+      [
+       "Francisca",
+       [
+        "L7",
+        3
+       ],
+       "rise"
+      ]
+     ]
+    },
+    {
+     "font": "sansTrack",
+     "color": "liston",
+     "parts": [
+      [
+       "NARVARTE",
+       [
+        "L7",
+        4
+       ],
+       "track"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ENDCARD": {
+  "over": "PRECIOS ACCESIBLES",
+  "desde": "DESDE",
+  "precio": "$1,000",
+  "script": "pesos por tu página",
+  "pill": "Paquete de 3 videos promocionales: $1,500",
+  "elevate": "ELEVATE NEGOCIOS · AGUASCALIENTES",
+  "legal": "Demo de cortesía de Elevate Negocios · pieza no oficial"
+ },
+ "events": [
+  {
+   "t": 0,
+   "type": "sub_hit"
+  },
+  {
+   "t": 0.02,
+   "type": "ribbon_whoosh",
+   "pan": [
+    -0.8,
+    0.8
+   ]
+  },
+  {
+   "t": 0.47,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 0.5,
+   "type": "snip"
+  },
+  {
+   "t": 0.56,
+   "type": "panel_in",
+   "pan": -0.4
+  },
+  {
+   "t": 0.61,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 0.8,
+   "type": "panel_in",
+   "pan": 0.4
+  },
+  {
+   "t": 0.81,
+   "type": "silk",
+   "dur": 0.8
+  },
+  {
+   "t": 0.86,
+   "type": "glass_set",
+   "pan": -0.3
+  },
+  {
+   "t": 1.1,
+   "type": "glass_set",
+   "pan": 0.3
+  },
+  {
+   "t": 1.2,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 1.5,
+   "type": "cinch"
+  },
+  {
+   "t": 1.59,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 1.84,
+   "type": "knot"
+  },
+  {
+   "t": 1.89,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 2,
+   "type": "suck"
+  },
+  {
+   "t": 2.09,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 2.2,
+   "type": "ring_form"
+  },
+  {
+   "t": 2.3,
+   "type": "shimmer"
+  },
+  {
+   "t": 2.52,
+   "type": "text_out"
+  },
+  {
+   "t": 3,
+   "type": "lift"
+  },
+  {
+   "t": 3.01,
+   "type": "stamp_whoosh",
+   "pan": 0.5
+  },
+  {
+   "t": 3.04,
+   "type": "glass_morph"
+  },
+  {
+   "t": 3.25,
+   "type": "stamp",
+   "pan": 0.5,
+   "n": 0
+  },
+  {
+   "t": 3.28,
+   "type": "glass_ring",
+   "pan": 0.5,
+   "n": 0
+  },
+  {
+   "t": 3.35,
+   "type": "tick",
+   "pan": 0.5
+  },
+  {
+   "t": 3.5,
+   "type": "click"
+  },
+  {
+   "t": 3.76,
+   "type": "stamp_whoosh",
+   "pan": 0.5
+  },
+  {
+   "t": 4,
+   "type": "stamp",
+   "pan": 0.5,
+   "n": 1
+  },
+  {
+   "t": 4.03,
+   "type": "glass_ring",
+   "pan": 0.5,
+   "n": 1
+  },
+  {
+   "t": 4.1,
+   "type": "tick",
+   "pan": 0.5
+  },
+  {
+   "t": 4.51,
+   "type": "stamp_whoosh",
+   "pan": 0.5
+  },
+  {
+   "t": 4.75,
+   "type": "stamp",
+   "pan": 0.5,
+   "n": 2
+  },
+  {
+   "t": 4.78,
+   "type": "glass_ring",
+   "pan": 0.5,
+   "n": 2
+  },
+  {
+   "t": 4.85,
+   "type": "tick",
+   "pan": 0.5
+  },
+  {
+   "t": 4.9,
+   "type": "swipe",
+   "pan": -0.3
+  },
+  {
+   "t": 5.3,
+   "type": "silk",
+   "dur": 0.5
+  },
+  {
+   "t": 5.5,
+   "type": "whip",
+   "pan": [
+    -0.6,
+    0.6
+   ]
+  },
+  {
+   "t": 5.92,
+   "type": "panel_in",
+   "pan": -0.5
+  },
+  {
+   "t": 5.97,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 6.2,
+   "type": "panel_in",
+   "pan": 0.5
+  },
+  {
+   "t": 6.22,
+   "type": "glass_set",
+   "pan": -0.5
+  },
+  {
+   "t": 6.3,
+   "type": "silk",
+   "dur": 0.9
+  },
+  {
+   "t": 6.43,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 6.48,
+   "type": "panel_in",
+   "pan": 0
+  },
+  {
+   "t": 6.5,
+   "type": "glass_set",
+   "pan": 0.5
+  },
+  {
+   "t": 6.6,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 6.78,
+   "type": "glass_set",
+   "pan": 0
+  },
+  {
+   "t": 6.9,
+   "type": "air",
+   "dur": 0.9
+  },
+  {
+   "t": 7.72,
+   "type": "text_out"
+  },
+  {
+   "t": 7.84,
+   "type": "whip",
+   "pan": [
+    0.5,
+    -0.5
+   ]
+  },
+  {
+   "t": 8.18,
+   "type": "pop",
+   "pan": -0.5,
+   "n": 0
+  },
+  {
+   "t": 8.3,
+   "type": "pop",
+   "pan": 0.5,
+   "n": 1
+  },
+  {
+   "t": 8.32,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 8.42,
+   "type": "pop",
+   "pan": 0.3,
+   "n": 2
+  },
+  {
+   "t": 8.54,
+   "type": "pop",
+   "pan": -0.3,
+   "n": 3
+  },
+  {
+   "t": 8.55,
+   "type": "silk",
+   "dur": 0.7
+  },
+  {
+   "t": 8.61,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 8.7,
+   "type": "air",
+   "dur": 1
+  },
+  {
+   "t": 8.83,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 9.18,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 9.31,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 9.45,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 9.74,
+   "type": "text_out"
+  },
+  {
+   "t": 9.84,
+   "type": "whip",
+   "pan": [
+    0.6,
+    -0.2
+   ]
+  },
+  {
+   "t": 10.28,
+   "type": "glass_set"
+  },
+  {
+   "t": 10.36,
+   "type": "chip",
+   "pan": -0.5,
+   "n": 0
+  },
+  {
+   "t": 10.56,
+   "type": "chip",
+   "pan": 0.5,
+   "n": 1
+  },
+  {
+   "t": 10.66,
+   "type": "silk",
+   "dur": 0.6
+  },
+  {
+   "t": 10.76,
+   "type": "chip",
+   "pan": -0.4,
+   "n": 2
+  },
+  {
+   "t": 10.95,
+   "type": "tap"
+  },
+  {
+   "t": 10.98,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 10.99,
+   "type": "click"
+  },
+  {
+   "t": 11.05,
+   "type": "swipe",
+   "dur": 0.5
+  },
+  {
+   "t": 11.16,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 11.34,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 11.84,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 12,
+   "type": "text_out"
+  },
+  {
+   "t": 12,
+   "type": "chip_out",
+   "pan": -0.5
+  },
+  {
+   "t": 12,
+   "type": "swipe"
+  },
+  {
+   "t": 12.1,
+   "type": "chip_out",
+   "pan": 0.5
+  },
+  {
+   "t": 12.2,
+   "type": "chip_out",
+   "pan": -0.4
+  },
+  {
+   "t": 12.48,
+   "type": "tap"
+  },
+  {
+   "t": 12.5,
+   "type": "glass_bloom"
+  },
+  {
+   "t": 12.56,
+   "type": "silk",
+   "dur": 0.4
+  },
+  {
+   "t": 12.67,
+   "type": "word",
+   "n": 0
+  },
+  {
+   "t": 12.9,
+   "type": "word",
+   "n": 1
+  },
+  {
+   "t": 13,
+   "type": "pulse"
+  },
+  {
+   "t": 13.06,
+   "type": "word",
+   "n": 2
+  },
+  {
+   "t": 13.5,
+   "type": "pulse"
+  },
+  {
+   "t": 13.72,
+   "type": "glass_set"
+  },
+  {
+   "t": 13.77,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 13.8,
+   "type": "swipe",
+   "dur": 0.6
+  },
+  {
+   "t": 13.93,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 14.02,
+   "type": "air",
+   "dur": 0.7
+  },
+  {
+   "t": 14.35,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 14.47,
+   "type": "word",
+   "script": true
+  },
+  {
+   "t": 14.5,
+   "type": "glass_morph"
+  },
+  {
+   "t": 15.02,
+   "type": "ring_form"
+  },
+  {
+   "t": 15.12,
+   "type": "shimmer"
+  },
+  {
+   "t": 15.35,
+   "type": "word",
+   "script": false
+  },
+  {
+   "t": 15.94,
+   "type": "text_out"
+  },
+  {
+   "t": 15.98,
+   "type": "whip",
+   "pan": [
+    0,
+    0
+   ]
+  },
+  {
+   "t": 16,
+   "type": "sub_hit",
+   "big": true
+  },
+  {
+   "t": 16.28,
+   "type": "tick"
+  },
+  {
+   "t": 16.3,
+   "type": "silk",
+   "dur": 0.4
+  },
+  {
+   "t": 16.36,
+   "type": "silk",
+   "dur": 0.5
+  },
+  {
+   "t": 16.4,
+   "type": "tick"
+  },
+  {
+   "t": 16.62,
+   "type": "glass_set"
+  },
+  {
+   "t": 16.86,
+   "type": "tick"
+  },
+  {
+   "t": 17.05,
+   "type": "pop",
+   "n": 1
+  },
+  {
+   "t": 17.45,
+   "type": "stamp",
+   "n": 3
+  },
+  {
+   "t": 17.49,
+   "type": "shimmer"
+  },
+  {
+   "t": 18,
+   "type": "air",
+   "dur": 0.5
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "rosas": {
+  "file": "rosas.jpg",
+  "w": 900,
+  "h": 1090,
+  "name": "Rosas de jardín",
+  "group": "temporada",
+  "src": "01_rosas_jardin.jpg"
+ },
+ "crisantemos": {
+  "file": "crisantemos.jpg",
+  "w": 900,
+  "h": 1090,
+  "name": "Crisantemos",
+  "group": "temporada",
+  "src": "02_crisantemos_magenta.jpg"
+ },
+ "girasoles": {
+  "file": "girasoles.jpg",
+  "w": 900,
+  "h": 870,
+  "name": "Girasoles",
+  "group": "temporada",
+  "src": "03_girasoles.jpg"
+ },
+ "lilis": {
+  "file": "lilis.jpg",
+  "w": 900,
+  "h": 1070,
+  "name": "Lilis",
+  "group": "temporada",
+  "src": "04_lilis_naranja.jpg"
+ },
+ "dalias": {
+  "file": "dalias.jpg",
+  "w": 820,
+  "h": 740,
+  "name": "Dalias",
+  "group": "temporada",
+  "src": "05_dalias.jpg"
+ },
+ "ramo_pastel": {
+  "file": "ramo_pastel.jpg",
+  "w": 880,
+  "h": 850,
+  "name": "Ramo pastel con eucalipto",
+  "group": "ramos",
+  "src": "06_ramo_pastel_eucalipto.jpg"
+ },
+ "ramo_hortensia": {
+  "file": "ramo_hortensia.jpg",
+  "w": 780,
+  "h": 755,
+  "name": "Ramo con hortensia",
+  "group": "ramos",
+  "src": "07_ramo_hortensia_azul_claro.jpg"
+ },
+ "statice": {
+  "file": "statice.jpg",
+  "w": 900,
+  "h": 879,
+  "name": "Flores de temporada",
+  "group": "temporada",
+  "src": "08_flores_rosas_mercado.jpg"
+ },
+ "tulipanes": {
+  "file": "tulipanes.jpg",
+  "w": 900,
+  "h": 940,
+  "name": "Tulipanes",
+  "group": "temporada",
+  "src": "09_tulipanes.jpg"
+ },
+ "ramo_lila": {
+  "file": "ramo_lila.jpg",
+  "w": 900,
+  "h": 1009,
+  "name": "Ramo en papel lila",
+  "group": "ramos",
+  "src": "10_ramo_papel_lila.jpg"
+ },
+ "ramo_colorido": {
+  "file": "ramo_colorido.jpg",
+  "w": 790,
+  "h": 778,
+  "name": "Ramo colorido",
+  "group": "ramos",
+  "src": "11_ramo_colorido_alstroemerias.jpg"
+ },
+ "_logo_disc": {
+  "cx": 401.0,
+  "cy": 376.5,
+  "r": 375.5
+ },
+ "_logo": {
+  "file": "logo.png",
+  "w": 750,
+  "h": 750
+ }
+}

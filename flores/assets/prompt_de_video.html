@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las Flores de Francisca · Prompt de video</title>
+<style>
+  :root{--bg:#0e1a12;--card:#15281b;--line:#1f3a28;--ink:#f6efe6;--mute:#8fb592;--green:#5e8c61;--pink:#5e8c61;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,Segoe UI,Arial,sans-serif;padding:16px;max-width:900px;margin-inline:auto}
+  h1{font-size:20px;margin:6px 0 4px}
+  p.sub{color:var(--mute);margin:0 0 14px}
+  .bar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2;display:flex;gap:10px;align-items:center}
+  button{background:var(--green);color:#2a170f;border:0;border-radius:10px;padding:12px 18px;font-weight:700;font-size:15px;cursor:pointer}
+  button:active{transform:scale(.98)}
+  #st{color:var(--pink);font-size:14px}
+  pre{white-space:pre-wrap;word-wrap:break-word;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font:13.5px/1.55 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+  h2{font-size:15px;margin:22px 0 8px;color:var(--green)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .grid figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .grid img{width:100%;height:150px;object-fit:cover;display:block}
+  .grid figcaption{font-size:12px;color:var(--mute);padding:6px 8px}
+</style>
+</head>
+<body>
+<h1>Las Flores de Francisca · Prompt de video</h1>
+<p class="sub">CDMX · 16 s + 2 s end card · 9:16 y 1:1</p>
+<div class="bar"><button id="cp">Copiar prompt</button><span id="st"></span></div>
+
+<pre id="prompt">OBJETIVO
+Produce en código un video promocional spec de 16 s + 2 s de end card para Las Flores de Francisca (puesto de flores en la col. Narvarte, CDMX): ramos y arreglos personalizados con flores de temporada. Meta: que la dueña piense &quot;quiero una publicidad así&quot; y vea cómo se vería su propia página web con catálogo y botón de WhatsApp. Trabaja como &quot;el mejor diseñador gráfico del mundo con un equipo enorme y presupuesto ilimitado&quot;. Formato principal 9:16 (1080x1920) y un re-layout real en 1:1 (no recorte). Master a 60 fps y versión H.264 a 30 fps para WhatsApp e Instagram. Nada de video generado por IA: todo en código.
+
+PRIORIDADES
+1. Gancho de un golpe fuerte en el primer beat (0.00-0.50 s).
+2. Una sola idea, un solo trazo que hace todo.
+3. Sus fotos reales de flores como protagonistas, una cosa importante por cuadro.
+4. Kinetic type y motion graphics como protagonistas.
+5. Cero datos inventados. Ante la duda, fuera de la pantalla.
+
+IDEA
+&quot;El ramo se arma&quot;. Un solo listón dorado fino cruza la pantalla en el primer beat y va atando, flor por flor, un ramo: girasoles, lilis, dalias, rosas, tulipanes. Cada flor entra como un panel de cristal con grosor y el listón la ata al ramo. Luego el listón se vuelve el marco de cristal de un teléfono con su &quot;página&quot; y por último el subrayado del botón de WhatsApp. Frase eje: sus ramos son personalizados y de temporada. La línea es la idea; las flores son lo que ya tiene todos los días en su puesto.
+
+LOOK
+Glassmorphism real, motion graphics y kinetic type (los dos más importantes), liquid morph, isométrico minimalista con mucho espacio negativo. Fresco, elegante y oscuro, como un puesto de flores de noche bajo luz cálida. SIN AZUL en fondos ni acentos (las flores de las fotos pueden traer azul propio; el diseño no).
+Paleta (de su logo y sus flores): verde bosque oscuro #0E1A12 (fondo), hoja #5E8C61, crema #F6EFE6 (tipografía), rosa de su logo #E58FA8, girasol #F2B705, naranja lili #F28C28 (solo toques), listón dorado #C9A227. Contornos crema suaves.
+Tipografía: script caligráfico (afín al &quot;Las Flores de Francisca&quot; de su logo) para un acento y sans limpia para titulares y apoyo. Sin tipografías deformadas.
+
+TÉCNICAS OBLIGATORIAS
+- Renderizador 2.5D en código (canvas/WebGL o numpy/OpenCV). Motor sugerido: Node + Playwright + ffmpeg.
+- Función determinista frame(t) y supermuestreo temporal de 8 subcuadros para el motion blur.
+- Un solo plano continuo, cero cortes duros. Un solo campo líquido y una sola cámara compartidos por todas las escenas. Los morphs interpolan campos de distancia (SDF), nunca fundidos de opacidad.
+- Glass que desenfoca de verdad lo que tiene detrás: blur 28 a 40 px, saturación 140 %, borde de 1 px, ruido 2 %.
+- Isométrico real a 30° con luz fija arriba-izquierda y sombras de contacto que crecen.
+- Kinetic type por glifo con stagger de 20 a 35 ms, máximo 3 o 4 palabras en pantalla, cada palabra con coreografía propia y aterrizando en su palabra de la locución.
+- Objetos reales (biseles, grosor, refracción), nunca siluetas planas ni barras de relleno.
+- Las fotos entran como paneles de cristal con grosor y reflejo; no escalar por encima de su resolución (son capturas de pantalla de Instagram: en un teléfono caben bien, a pantalla completa pueden verse suaves).
+
+DATOS VERIFICADOS
+- Negocio: Las Flores De Francisca, Cumbres de Maltrata 155, col. Narvarte, CDMX (bio de Instagram y Maps coinciden).
+- Instagram: lasfloresdefrancisca (49 publicaciones, 232 seguidores el 14-nov-2026, según captura). No se mostrará el usuario en pantalla. Última publicación visible: 16 de septiembre (sin año: el actual).
+- Productos vistos en su feed e historias: ramos con papel y eucalipto, ramos de hortensia, tulipanes, girasoles, lilis, dalias, rosas, crisantemos, alstroemerias, arreglos de temporada, globos para San Valentín y plantas suculentas.
+- Historia con medios de pago: efectivo y transferencia. No se muestra en el video.
+- Sitio web: ninguno. No tiene enlace en la bio.
+- Reseñas y calificación de Google: no se usan en el video.
+
+NO USAR SIN CONFIRMAR CON EL DUEÑO
+- Precios: no mostrar ninguno.
+- Teléfono (aparece en su bio de Instagram pero no en Maps): no mostrarlo en pantalla.
+- Horarios: su historia dice lunes a sábado 9:00 a 21:00 y domingo 10:00 a 18:00; Maps dice domingo hasta 20:00. Contradicción: no mostrar.
+- Envíos a domicilio: una historia de febrero 2024 dice que no cuentan con envíos. No mencionar envíos.
+- Fotos con manos, personas o negocios vecinos visibles: no usar.
+- Flores teñidas o con brillo artificial y gráficos de San Valentín 2024 ya vencidos: no usar.
+- Fotos tomadas de capturas: pedir originales al negocio antes de publicar.
+
+ASSETS
+Carpeta ./assets (usar solo estos, sin recolorear, sin rellenar con IA):
+00_logo_las_flores_de_francisca.jpg (foto de perfil circular con rosas y hojas; es su marca: solo mover, escalar, desenfocar o enmascarar en círculo; trae esquinas grises fuera del círculo)
+01_rosas_jardin.jpg
+02_crisantemos_magenta.jpg
+03_girasoles.jpg
+04_lilis_naranja.jpg
+05_dalias.jpg
+06_ramo_pastel_eucalipto.jpg
+07_ramo_hortensia_azul_claro.jpg (la hortensia es azul natural; usar como foto, sin teñir el fondo del diseño)
+08_flores_rosas_mercado.jpg
+09_tulipanes.jpg
+10_ramo_papel_lila.jpg
+11_ramo_colorido_alstroemerias.jpg
+Si un asset trae texto, botones de interfaz o personas no previstos, recortar o enmascarar.
+
+BEAT SHEET
+60 fps, 120 BPM (1 beat = 0.5 s, compás = 2.0 s), 16.00 s + 2.00 s de end card.
+0.00-0.50 Golpe: el listón dorado cruza la pantalla sobre fondo verde bosque y se corta en el primer beat. Sub grave.
+0.50-2.00 El listón ata el primer ramo: girasoles (03) y lilis (04). Kinetic &quot;TU RAMO&quot; / &quot;COMO TÚ LO QUIERES&quot;, cada palabra con su coreografía.
+2.00-3.00 El nudo del listón hace morph SDF al círculo de su logo (asset 00).
+3.00-6.00 El círculo se vuelve el marco de cristal de un teléfono; entran tres tarjetas isométricas de cristal que se estampan en el kick: RAMOS (06), TULIPANES (09), GIRASOLES (03).
+6.00-8.00 Parallax en profundidad de 10, 11 y 07 como paneles de cristal; kinetic &quot;FLORES&quot; / &quot;DE TEMPORADA&quot;.
+8.00-10.00 Muro de color: 01, 02, 05 y 08 orbitando suave en isométrico; kinetic &quot;TODO EL COLOR&quot; / &quot;DE TU PUESTO&quot;.
+10.00-12.00 Catálogo: chips de cristal (RAMOS · ARREGLOS · TEMPORADA) sobre el teléfono, el listón pasa entre los chips.
+12.00-14.00 Botón de cristal &quot;PIDE POR WHATSAPP&quot; con icono de WhatsApp; el listón se vuelve el subrayado y pulsa con el kick.
+14.00-16.00 Pull-back de cámara, el teléfono se cierra al círculo del logo; &quot;Las Flores de Francisca · Narvarte&quot;. Respiro musical.
+16.00-18.00 End card sobre fondo verde bosque: &quot;Precios accesibles desde $1,000 pesos por tu página&quot; / &quot;Paquete de 3 videos promocionales: $1,500&quot; / &quot;Elevate Negocios · Aguascalientes&quot; / &quot;Demo de cortesía de Elevate Negocios · pieza no oficial&quot;. Golpe grave en el corte final.
+
+LOCUCIÓN
+ElevenLabs, español de México, voz femenina cálida y natural, nunca acelerada. Guion en una sola llamada, 2 tomas. Tiempos de inicio:
+0.50 &quot;Tu ramo, como tú lo quieres.&quot;
+3.00 &quot;Ramos, tulipanes y girasoles.&quot;
+6.00 &quot;Flores de temporada, para ti.&quot;
+8.20 &quot;Imagina todo esto en tu propia página.&quot;
+10.40 &quot;Y todo el color de tu puesto.&quot;
+12.40 &quot;Pide por WhatsApp.&quot;
+14.40 &quot;Las Flores de Francisca. Narvarte.&quot;
+16.30 &quot;Tu página, desde mil pesos.&quot;
+Después de generar la voz, bloquear la línea de tiempo a las duraciones reales.
+
+MÚSICA
+Original, hecha en código, 120 BPM entero, compás de 2.0 s. Fresca y elegante (guitarra suave, celesta, pizzicato, cuerdas), una capa nueva por sección, lift en la revelación del teléfono (3.00 s), respiro antes del end card (14.00-16.00) y golpe grave en el corte final (16.00 s). Al menos 12 dB por debajo de la voz en cada palabra.
+
+SONIDO
+Al menos 70 cues de [tu biblioteca de SFX], uno por cada movimiento visible: trazo del listón, nudo, entrada de cada flor, estampado de cada tarjeta, deslizamientos de cristal, parallax, clic del botón, pulso del subrayado. Mezcla: voz alrededor de -16 LUFS, master -14 LUFS / -1.25 dBTP.
+
+MARCA
+El logo (asset 00) solo se mueve, escala, desenfoca o enmascara; jamás se redibuja ni se recolorea. Es de resolución moderada: usarlo a tamaño medio y pedir el logo en alta resolución antes de la versión final.
+
+SEGURIDAD EN PANTALLA
+Contenido clave lejos de los 250 px superiores y los 340 px inferiores en 9:16. Máximo 3 o 4 palabras a la vez, alto contraste, ortografía correcta en español. Sin precios, teléfono, usuario de Instagram, horarios, envíos ni reseñas. Sin personas identificables.
+
+REGLAS DE CALIDAD
+- Un solo plano continuo, cero cortes duros; ningún morph por fundido de opacidad.
+- Nada de estética PowerPoint, fotos con zoom y transiciones predeterminadas, glow excesivo ni siluetas planas.
+- Fotos nítidas: si una no alcanza resolución, reducir su tamaño en pantalla.
+- Cada movimiento tiene intención y un SFX; cada palabra aterriza en su palabra de la locución.
+- No inventar nada: si un dato no está en DATOS VERIFICADOS, no aparece.
+- Verificar fotograma por fotograma y en un celular real antes de enseñar la pieza. No afirmar que se renderizó o probó algo que no se ejecutó.
+- Es una pieza spec privada: no publicar sin permiso del negocio.
+
+PROCESO
+Trabaja por fases y espera mi aprobación en cada una.
+1. Revisar assets (resolución, texto o personas a recortar) y reportar.
+2. Brief con tiempos exactos por fotograma a 60 fps.
+3. Generar primero la voz y bloquear la línea de tiempo a ella.
+4. Construir en partes paralelas con una función frame(t) compartida, un solo campo líquido y una sola cámara.
+5. Prueba corta de dirección (3 a 5 s, baja resolución, 30 fps) y esperar aprobación antes del render completo.
+6. Preview, hoja de contactos y chequeo cuadro por cuadro, con una ronda de arreglos.
+7. Finales: 9:16 y 1:1 (re-layout real), master 60 fps y H.264 30 fps, más stems de voz, música y SFX.
+</pre>
+
+<h2>Assets de apoyo (carpeta ./assets)</h2>
+<div class="grid"><figure><img src="assets/00_logo_las_flores_de_francisca.jpg"><figcaption>00_logo_las_flores_de_francisca.jpg</figcaption></figure><figure><img src="assets/01_rosas_jardin.jpg"><figcaption>01_rosas_jardin.jpg</figcaption></figure><figure><img src="assets/02_crisantemos_magenta.jpg"><figcaption>02_crisantemos_magenta.jpg</figcaption></figure><figure><img src="assets/03_girasoles.jpg"><figcaption>03_girasoles.jpg</figcaption></figure><figure><img src="assets/04_lilis_naranja.jpg"><figcaption>04_lilis_naranja.jpg</figcaption></figure><figure><img src="assets/05_dalias.jpg"><figcaption>05_dalias.jpg</figcaption></figure><figure><img src="assets/06_ramo_pastel_eucalipto.jpg"><figcaption>06_ramo_pastel_eucalipto.jpg</figcaption></figure><figure><img src="assets/07_ramo_hortensia_azul_claro.jpg"><figcaption>07_ramo_hortensia_azul_claro.jpg</figcaption></figure><figure><img src="assets/08_flores_rosas_mercado.jpg"><figcaption>08_flores_rosas_mercado.jpg</figcaption></figure><figure><img src="assets/09_tulipanes.jpg"><figcaption>09_tulipanes.jpg</figcaption></figure><figure><img src="assets/10_ramo_papel_lila.jpg"><figcaption>10_ramo_papel_lila.jpg</figcaption></figure><figure><img src="assets/11_ramo_colorido_alstroemerias.jpg"><figcaption>11_ramo_colorido_alstroemerias.jpg</figcaption></figure></div>
+<script>
+document.getElementById('cp').addEventListener('click', function(){
+  var t = document.getElementById('prompt').innerText, st = document.getElementById('st');
+  function ok(){ st.textContent = 'Copiado'; setTimeout(function(){ st.textContent=''; }, 2000); }
+  function fb(){
+    try {
+      var r = document.createRange(); r.selectNodeContents(document.getElementById('prompt'));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      document.execCommand('copy'); ok();
+    } catch(e){ st.textContent = 'Selecciona el texto y copia'; }
+  }
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, fb); else fb();
+  } catch(e){ fb(); }
+});
+</script>
+</body>
+</html>

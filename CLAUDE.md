@@ -27,3 +27,6 @@ Al terminar, mándale a Salvador los archivos con SendUserFile, no solo la ruta:
 
 Base para la siguiente: `tools/client_board.js` (Siniestro Tattoo) captura la página real y arma la lámina,
 y `video/out/mensaje_whatsapp.txt` es un ejemplo del mensaje.
+
+Cada proyecto nuevo va en su propia carpeta con la misma estructura. El más reciente es `flores/`
+(Las Flores de Francisca): compositor en Canvas 2D, render en ~7 min por formato, y su propio `tools/client_board.js`.
